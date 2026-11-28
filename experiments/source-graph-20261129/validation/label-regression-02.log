@@ -1,0 +1,17 @@
+test_hop_summary_names_starting_population_and_keeps_observed_values (test_run_study_labels.DistributionLabelsTests.test_hop_summary_names_starting_population_and_keeps_observed_values) ... ok
+test_replicate_distribution_keeps_seed_population_label (test_run_study_labels.DistributionLabelsTests.test_replicate_distribution_keeps_seed_population_label) ... ok
+test_ancestor_directory_aliases_are_refused (test_snapshot_native.NativeSnapshotTests.test_ancestor_directory_aliases_are_refused) ... ok
+test_malformed_record_cannot_receive_a_snapshot_manifest (test_snapshot_native.NativeSnapshotTests.test_malformed_record_cannot_receive_a_snapshot_manifest) ... ok
+test_more_than_32_links_and_duplicate_links_are_rejected (test_snapshot_native.NativeSnapshotTests.test_more_than_32_links_and_duplicate_links_are_rejected) ... ok
+test_older_malformed_snapshot_is_rejected_on_revalidation (test_snapshot_native.NativeSnapshotTests.test_older_malformed_snapshot_is_rejected_on_revalidation) ... ok
+test_oversized_record_refused_before_full_read_or_json_parse (test_snapshot_native.NativeSnapshotTests.test_oversized_record_refused_before_full_read_or_json_parse) ... ok
+test_schema_and_type_failures_are_rejected_by_read_contract (test_snapshot_native.NativeSnapshotTests.test_schema_and_type_failures_are_rejected_by_read_contract) ... ok
+test_valid_snapshot_revalidates_same_bytes_and_retains_missing_targets (test_snapshot_native.NativeSnapshotTests.test_valid_snapshot_revalidates_same_bytes_and_retains_missing_targets) ... ok
+test_gate_checks_original_handles_and_declared_count (test_snapshot_native.PrivatePolicyTests.test_gate_checks_original_handles_and_declared_count) ... ok
+test_public_document_order_is_not_forced_to_be_lexical (test_snapshot_native.PrivatePolicyTests.test_public_document_order_is_not_forced_to_be_lexical) ... ok
+test_unsorted_private_graph_refused_before_outcomes_or_labels (test_snapshot_native.PrivatePolicyTests.test_unsorted_private_graph_refused_before_outcomes_or_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.248s
+
+OK

@@ -1,0 +1,33 @@
+name: Source graph research reproduction
+
+on:
+  push:
+    paths:
+      - 'experiments/source-graph-20261129/**'
+      - '.github/workflows/source-graph-research.yml'
+  pull_request:
+    paths:
+      - 'experiments/source-graph-20261129/**'
+      - '.github/workflows/source-graph-research.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned research dependencies
+        run: python -m pip install -r experiments/source-graph-20261129/requirements.txt
+      - name: Validate synthetic parser, graph and snapshot cases
+        working-directory: experiments/source-graph-20261129
+        run: python -B -m unittest -v test_extract_graph.py test_graph_metrics.py test_snapshot_native.py test_run_study_labels.py
+      - name: Reproduce frozen public outcomes without model calls
+        working-directory: experiments/source-graph-20261129
+        run: python -B verify_reproduction.py

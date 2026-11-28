@@ -1,0 +1,12 @@
+{
+  "status": "REPRODUCED",
+  "public_arms": 3,
+  "frozen_files": 52,
+  "random_replicates_per_arm": 200,
+  "excluded_result_fields": [
+    "computed_at"
+  ],
+  "compressed_outcomes_compared_after_decompression": true,
+  "experimental_model_calls": 0,
+  "command": ".venv/bin/python -B verify_reproduction.py"
+}

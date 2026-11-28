@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "commit": "0e1871f5c9fe80b79efc8ab03eb6af4033b799aa",
+  "tree": "b5764ea83a37fb5f89a3dc3b0ff391a041c302f0",
+  "files_verified": 52,
+  "verified_at": "2026-11-28T19:34:44.911700+00:00",
+  "method": "Compare frozen bytes, Git blob IDs and tree with existing local Git objects for the named public commit. Not a signature or publisher authentication."
+}
