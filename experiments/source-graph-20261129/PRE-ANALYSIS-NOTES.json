@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-11-28T19:16:34.858036+00:00",
+  "before_real_graph_outcomes": true,
+  "source_code_observation": "RecordStore.publish validates linked records before publishing the new content-addressed record; links are sorted and records are immutable under the supported writer.",
+  "prediction": "The writer lifecycle suggests a dependency DAG rather than a Wikipedia-like loop. A measured absence of cycles would be consistent with this construction, not evidence of better reasoning. Hand-edited or imported data could violate writer assumptions, so inspect rather than assume.",
+  "source": "https://github.com/zacheriasliang-glitch/lodestone/blob/0e1871f5c9fe80b79efc8ab03eb6af4033b799aa/src/lodestone_machinery/records.py",
+  "no_protocol_outcome_rule_changed": true
+}

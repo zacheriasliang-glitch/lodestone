@@ -1,0 +1,97 @@
+{
+  "schema": "lodestone-validation-rerun-comparison/v1",
+  "amendment": "02",
+  "recorded_at": "2026-11-28T19:35:07.570792+00:00",
+  "status": "PASS",
+  "scientific_values_identical_all_arms": true,
+  "original_public_result_bytes_preserved": true,
+  "original_private_run_02_bytes_preserved": true,
+  "contains_private_payloads_or_metrics": false,
+  "allowed_result_field_changes": [
+    "computed_at",
+    "code_sha256.run_study.py",
+    "first.hops_to_cycle_entry_or_terminal.description",
+    "last.hops_to_cycle_entry_or_terminal.description"
+  ],
+  "runs": [
+    {
+      "arm": "primary_prose",
+      "old_run": "results-run-01/primary_prose",
+      "authoritative_run": "results/primary_prose",
+      "scientific_values_identical": true,
+      "raw_outcomes_identical": [
+        "first.json",
+        "last.json",
+        "random-pairs.json",
+        "random-runs.json.gz"
+      ],
+      "input_unchanged": true,
+      "allowed_changed_fields": [
+        "computed_at",
+        "code_sha256.run_study.py",
+        "first.hops_to_cycle_entry_or_terminal.description",
+        "last.hops_to_cycle_entry_or_terminal.description"
+      ],
+      "prior_computed_at": "2026-11-28T19:25:00.066321+00:00",
+      "new_computed_at": "2026-11-28T19:34:39.323450+00:00",
+      "private": false
+    },
+    {
+      "arm": "primary_paragraph_only",
+      "old_run": "results-run-01/primary_paragraph_only",
+      "authoritative_run": "results/primary_paragraph_only",
+      "scientific_values_identical": true,
+      "raw_outcomes_identical": [
+        "first.json",
+        "last.json",
+        "random-pairs.json",
+        "random-runs.json.gz"
+      ],
+      "input_unchanged": true,
+      "allowed_changed_fields": [
+        "computed_at",
+        "code_sha256.run_study.py",
+        "first.hops_to_cycle_entry_or_terminal.description",
+        "last.hops_to_cycle_entry_or_terminal.description"
+      ],
+      "prior_computed_at": "2026-11-28T19:25:02.536050+00:00",
+      "new_computed_at": "2026-11-28T19:34:43.106664+00:00",
+      "private": false
+    },
+    {
+      "arm": "secondary_prose",
+      "old_run": "results-run-01/secondary_prose",
+      "authoritative_run": "results/secondary_prose",
+      "scientific_values_identical": true,
+      "raw_outcomes_identical": [
+        "first.json",
+        "last.json",
+        "random-pairs.json",
+        "random-runs.json.gz"
+      ],
+      "input_unchanged": true,
+      "allowed_changed_fields": [
+        "computed_at",
+        "code_sha256.run_study.py",
+        "first.hops_to_cycle_entry_or_terminal.description",
+        "last.hops_to_cycle_entry_or_terminal.description"
+      ],
+      "prior_computed_at": "2026-11-28T19:25:05.087447+00:00",
+      "new_computed_at": "2026-11-28T19:34:45.115391+00:00",
+      "private": false
+    }
+  ],
+  "tests": {
+    "command": ".venv/bin/python -B -m unittest -v test_run_study_labels test_snapshot_native",
+    "status": "PASS",
+    "tests": 12,
+    "log": "validation/label-regression-02.log"
+  },
+  "historical_runner_artifact": "reviews/run_study-before-label-fix.py",
+  "historical_runner_sha256_verified": true,
+  "public_reproduction": {
+    "status": "REPRODUCED",
+    "record": "validation/reproduction-02.json"
+  },
+  "public_projection": "Private run row (relative paths and timestamps only) omitted. Full local receipt preserves it; no public scientific fields changed."
+}

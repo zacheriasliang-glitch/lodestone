@@ -1,0 +1,475 @@
+{
+  "policy": "first",
+  "seed": 0,
+  "node_count": 33,
+  "start_count": 33,
+  "selected_edge_count": 25,
+  "unique_eligible_target_count": 96,
+  "distinct_target_count_distribution": {
+    "0": 8,
+    "1": 10,
+    "2": 3,
+    "3": 5,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "14": 1,
+    "20": 1
+  },
+  "start_distinct_target_count_distribution": {
+    "0": 8,
+    "1": 10,
+    "2": 3,
+    "3": 5,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "9": 1,
+    "14": 1,
+    "20": 1
+  },
+  "real_choice_node_count": 15,
+  "real_choice_start_count": 15,
+  "real_choice_nodes": [
+    "md:README.md",
+    "md:desktop/README.md",
+    "md:docs/capability-map.md",
+    "md:docs/desktop-validation/portable-preview.md",
+    "md:docs/nurarihyon.md",
+    "md:docs/orchestrator.md",
+    "md:docs/pando.md",
+    "md:docs/porcelain.md",
+    "md:docs/project-identity.md",
+    "md:docs/quickstart.md",
+    "md:docs/reviewed-lessons.md",
+    "md:docs/reviewed-source-graph.md",
+    "md:docs/source-memory-recovery.md",
+    "md:docs/toolkits.md",
+    "md:docs/workflow-dispatch.md"
+  ],
+  "real_choice_start_nodes": [
+    "md:README.md",
+    "md:desktop/README.md",
+    "md:docs/capability-map.md",
+    "md:docs/desktop-validation/portable-preview.md",
+    "md:docs/nurarihyon.md",
+    "md:docs/orchestrator.md",
+    "md:docs/pando.md",
+    "md:docs/porcelain.md",
+    "md:docs/project-identity.md",
+    "md:docs/quickstart.md",
+    "md:docs/reviewed-lessons.md",
+    "md:docs/reviewed-source-graph.md",
+    "md:docs/source-memory-recovery.md",
+    "md:docs/toolkits.md",
+    "md:docs/workflow-dispatch.md"
+  ],
+  "selected_outgoing": {
+    "md:README.md": "external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0",
+    "md:desktop/README.md": "md:README.md",
+    "md:docs/archives.md": null,
+    "md:docs/capability-map.md": "external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2",
+    "md:docs/conscience.md": "md:docs/nurarihyon-recovery.md",
+    "md:docs/continuity.md": null,
+    "md:docs/corpus-fold.md": "md:docs/archives.md",
+    "md:docs/decision-discernment.md": null,
+    "md:docs/desktop-validation/mechanical-preview.md": null,
+    "md:docs/desktop-validation/portable-preview.md": "md:desktop/README.md",
+    "md:docs/mailbox.md": null,
+    "md:docs/nurarihyon-recovery.md": null,
+    "md:docs/nurarihyon-service.md": null,
+    "md:docs/nurarihyon.md": "md:docs/quickstart.md",
+    "md:docs/orchestrator.md": "boundary:orchestrator/config/orchestrator.config.json",
+    "md:docs/origami-fold.md": null,
+    "md:docs/pando.md": "md:docs/quickstart.md",
+    "md:docs/porcelain.md": "boundary:experiments/porcelain-simulator/README.md",
+    "md:docs/project-identity.md": "md:README.md",
+    "md:docs/quickstart.md": "md:docs/nurarihyon.md",
+    "md:docs/reviewed-answers.md": "md:tools/local-memory/README.md",
+    "md:docs/reviewed-lessons.md": "md:docs/reviewed-source-graph.md",
+    "md:docs/reviewed-source-graph.md": "md:docs/reviewed-answers.md",
+    "md:docs/source-memory-recovery.md": "md:docs/archives.md",
+    "md:docs/supplied-candidates.md": "md:docs/capability-map.md",
+    "md:docs/toolkits.md": "md:docs/capability-map.md",
+    "md:docs/workflow-dispatch.md": "md:docs/desktop-validation/mechanical-preview.md",
+    "md:orchestrator/README.md": "md:docs/orchestrator.md",
+    "md:tools/continuity/README.md": "md:docs/continuity.md",
+    "md:tools/local-memory/README.md": "md:docs/continuity.md",
+    "md:tools/mailbox/README.md": "md:docs/mailbox.md",
+    "md:tools/origami-fold/README.md": "md:docs/origami-fold.md",
+    "md:tools/repository/README.md": "md:docs/archives.md"
+  },
+  "per_start": {
+    "md:README.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0\"]",
+      "terminal_kind": "external",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:desktop/README.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0\"]",
+      "terminal_kind": "external",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/archives.md": {
+      "endpoint": "[\"deadend\",\"md:docs/archives.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/capability-map.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2\"]",
+      "terminal_kind": "external",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/conscience.md": {
+      "endpoint": "[\"deadend\",\"md:docs/nurarihyon-recovery.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/continuity.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/corpus-fold.md": {
+      "endpoint": "[\"deadend\",\"md:docs/archives.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/decision-discernment.md": {
+      "endpoint": "[\"deadend\",\"md:docs/decision-discernment.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/desktop-validation/mechanical-preview.md": {
+      "endpoint": "[\"deadend\",\"md:docs/desktop-validation/mechanical-preview.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/desktop-validation/portable-preview.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0\"]",
+      "terminal_kind": "external",
+      "path_hops": 3,
+      "hops_to_endpoint": 3,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/mailbox.md": {
+      "endpoint": "[\"deadend\",\"md:docs/mailbox.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/nurarihyon-recovery.md": {
+      "endpoint": "[\"deadend\",\"md:docs/nurarihyon-recovery.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/nurarihyon-service.md": {
+      "endpoint": "[\"deadend\",\"md:docs/nurarihyon-service.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/nurarihyon.md": {
+      "endpoint": "[\"cycle\",[\"md:docs/nurarihyon.md\",\"md:docs/quickstart.md\"]]",
+      "terminal_kind": "cycle",
+      "path_hops": 2,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": 0,
+      "traversal_edges_to_repeat": 2
+    },
+    "md:docs/orchestrator.md": {
+      "endpoint": "[\"boundary\",\"boundary:orchestrator/config/orchestrator.config.json\"]",
+      "terminal_kind": "boundary",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/origami-fold.md": {
+      "endpoint": "[\"deadend\",\"md:docs/origami-fold.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 0,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/pando.md": {
+      "endpoint": "[\"cycle\",[\"md:docs/nurarihyon.md\",\"md:docs/quickstart.md\"]]",
+      "terminal_kind": "cycle",
+      "path_hops": 3,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": 1,
+      "traversal_edges_to_repeat": 3
+    },
+    "md:docs/porcelain.md": {
+      "endpoint": "[\"boundary\",\"boundary:experiments/porcelain-simulator/README.md\"]",
+      "terminal_kind": "boundary",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/project-identity.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0\"]",
+      "terminal_kind": "external",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/quickstart.md": {
+      "endpoint": "[\"cycle\",[\"md:docs/nurarihyon.md\",\"md:docs/quickstart.md\"]]",
+      "terminal_kind": "cycle",
+      "path_hops": 2,
+      "hops_to_endpoint": 0,
+      "hops_to_cycle_entry": 0,
+      "traversal_edges_to_repeat": 2
+    },
+    "md:docs/reviewed-answers.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/reviewed-lessons.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 4,
+      "hops_to_endpoint": 4,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/reviewed-source-graph.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 3,
+      "hops_to_endpoint": 3,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/source-memory-recovery.md": {
+      "endpoint": "[\"deadend\",\"md:docs/archives.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/supplied-candidates.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2\"]",
+      "terminal_kind": "external",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/toolkits.md": {
+      "endpoint": "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2\"]",
+      "terminal_kind": "external",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:docs/workflow-dispatch.md": {
+      "endpoint": "[\"deadend\",\"md:docs/desktop-validation/mechanical-preview.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:orchestrator/README.md": {
+      "endpoint": "[\"boundary\",\"boundary:orchestrator/config/orchestrator.config.json\"]",
+      "terminal_kind": "boundary",
+      "path_hops": 2,
+      "hops_to_endpoint": 2,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:tools/continuity/README.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:tools/local-memory/README.md": {
+      "endpoint": "[\"deadend\",\"md:docs/continuity.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:tools/mailbox/README.md": {
+      "endpoint": "[\"deadend\",\"md:docs/mailbox.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:tools/origami-fold/README.md": {
+      "endpoint": "[\"deadend\",\"md:docs/origami-fold.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    },
+    "md:tools/repository/README.md": {
+      "endpoint": "[\"deadend\",\"md:docs/archives.md\"]",
+      "terminal_kind": "deadend",
+      "path_hops": 1,
+      "hops_to_endpoint": 1,
+      "hops_to_cycle_entry": null,
+      "traversal_edges_to_repeat": null
+    }
+  },
+  "endpoints": {
+    "[\"boundary\",\"boundary:experiments/porcelain-simulator/README.md\"]": {
+      "kind": "boundary",
+      "terminal_target": "boundary:experiments/porcelain-simulator/README.md",
+      "basin_count": 1,
+      "basin_share": 0.030303030303030304
+    },
+    "[\"boundary\",\"boundary:orchestrator/config/orchestrator.config.json\"]": {
+      "kind": "boundary",
+      "terminal_target": "boundary:orchestrator/config/orchestrator.config.json",
+      "basin_count": 2,
+      "basin_share": 0.06060606060606061
+    },
+    "[\"cycle\",[\"md:docs/nurarihyon.md\",\"md:docs/quickstart.md\"]]": {
+      "kind": "cycle",
+      "cycle_nodes": [
+        "md:docs/nurarihyon.md",
+        "md:docs/quickstart.md"
+      ],
+      "basin_count": 3,
+      "basin_share": 0.09090909090909091
+    },
+    "[\"deadend\",\"md:docs/archives.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/archives.md",
+      "basin_count": 4,
+      "basin_share": 0.12121212121212122
+    },
+    "[\"deadend\",\"md:docs/continuity.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/continuity.md",
+      "basin_count": 6,
+      "basin_share": 0.18181818181818182
+    },
+    "[\"deadend\",\"md:docs/decision-discernment.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/decision-discernment.md",
+      "basin_count": 1,
+      "basin_share": 0.030303030303030304
+    },
+    "[\"deadend\",\"md:docs/desktop-validation/mechanical-preview.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/desktop-validation/mechanical-preview.md",
+      "basin_count": 2,
+      "basin_share": 0.06060606060606061
+    },
+    "[\"deadend\",\"md:docs/mailbox.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/mailbox.md",
+      "basin_count": 2,
+      "basin_share": 0.06060606060606061
+    },
+    "[\"deadend\",\"md:docs/nurarihyon-recovery.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/nurarihyon-recovery.md",
+      "basin_count": 2,
+      "basin_share": 0.06060606060606061
+    },
+    "[\"deadend\",\"md:docs/nurarihyon-service.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/nurarihyon-service.md",
+      "basin_count": 1,
+      "basin_share": 0.030303030303030304
+    },
+    "[\"deadend\",\"md:docs/origami-fold.md\"]": {
+      "kind": "deadend",
+      "terminal_node": "md:docs/origami-fold.md",
+      "basin_count": 2,
+      "basin_share": 0.06060606060606061
+    },
+    "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2\"]": {
+      "kind": "external",
+      "terminal_target": "external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2",
+      "basin_count": 3,
+      "basin_share": 0.09090909090909091
+    },
+    "[\"external\",\"external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0\"]": {
+      "kind": "external",
+      "terminal_target": "external:https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0",
+      "basin_count": 4,
+      "basin_share": 0.12121212121212122
+    }
+  },
+  "endpoint_count": 13,
+  "terminal_counts": {
+    "cycle": 3,
+    "deadend": 20,
+    "external": 7,
+    "unresolved": 0,
+    "boundary": 3
+  },
+  "terminal_fractions": {
+    "cycle": 0.09090909090909091,
+    "deadend": 0.6060606060606061,
+    "external": 0.21212121212121213,
+    "unresolved": 0.0,
+    "boundary": 0.09090909090909091
+  },
+  "cycle_basin_max_fraction": 0.09090909090909091,
+  "cycle_basin_max_count": 3,
+  "largest_cycle_basin_endpoints": [
+    "[\"cycle\",[\"md:docs/nurarihyon.md\",\"md:docs/quickstart.md\"]]"
+  ],
+  "endpoint_entropy_bits": 3.4983471493992453
+}

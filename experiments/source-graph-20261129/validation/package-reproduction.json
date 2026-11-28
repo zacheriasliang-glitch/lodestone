@@ -1,0 +1,10 @@
+{
+  "status": "REPRODUCED",
+  "public_arms": 3,
+  "frozen_files": 52,
+  "random_replicates_per_arm": 200,
+  "excluded_from_comparison": [
+    "computed_at"
+  ],
+  "model_calls": 0
+}

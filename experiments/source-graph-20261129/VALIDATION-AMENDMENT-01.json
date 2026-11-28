@@ -1,0 +1,14 @@
+{
+  "recorded_at": "2026-11-28T19:22:08.518731+00:00",
+  "kind": "VALIDATION_CORRECTION",
+  "before_public_outcomes": true,
+  "private_run_01_retained": true,
+  "findings": [
+    "Snapshot guard did not enforce all source RecordStore.read schema/size/symlink restrictions.",
+    "Private policy labels needed explicit validation that arrays were sorted."
+  ],
+  "evidence": "reviews/runner-review.md",
+  "actual_input_error_established": false,
+  "response": "Strengthen validators, test adverse fixtures, revalidate frozen native inputs and create run-02; compare scientific metrics with retained run-01. No graph-policy or corpus-selection change.",
+  "protocol_sha256": "25f1c4f52d35281e454282bb9f52651f8dcf9183b9f8a0bfb21eda73864e5c15"
+}
