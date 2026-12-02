@@ -1,0 +1,298 @@
+{
+  "descriptive_only": true,
+  "p_target_policy": "context",
+  "projection": "versioned",
+  "relations": {
+    "P": {
+      "depth_distributions": {
+        "longest": [
+          {
+            "distance": 0,
+            "start_count": 121
+          },
+          {
+            "distance": 1,
+            "start_count": 4
+          },
+          {
+            "distance": 2,
+            "start_count": 1
+          },
+          {
+            "distance": 3,
+            "start_count": 1
+          },
+          {
+            "distance": 4,
+            "start_count": 1
+          },
+          {
+            "distance": 5,
+            "start_count": 1
+          },
+          {
+            "distance": 6,
+            "start_count": 1
+          },
+          {
+            "distance": 7,
+            "start_count": 1
+          },
+          {
+            "distance": 8,
+            "start_count": 3
+          },
+          {
+            "distance": 9,
+            "start_count": 3
+          },
+          {
+            "distance": 10,
+            "start_count": 1
+          },
+          {
+            "distance": 11,
+            "start_count": 1
+          },
+          {
+            "distance": 12,
+            "start_count": 1
+          }
+        ],
+        "shortest": [
+          {
+            "distance": 0,
+            "start_count": 121
+          },
+          {
+            "distance": 1,
+            "start_count": 7
+          },
+          {
+            "distance": 2,
+            "start_count": 3
+          },
+          {
+            "distance": 3,
+            "start_count": 5
+          },
+          {
+            "distance": 4,
+            "start_count": 2
+          },
+          {
+            "distance": 5,
+            "start_count": 1
+          },
+          {
+            "distance": 6,
+            "start_count": 1
+          }
+        ]
+      },
+      "edge_occurrence_count": 37,
+      "node_count": 140,
+      "node_metadata_counts": {
+        "mixed_resolution_node_count": 0,
+        "mixed_role_state_node_count": 0,
+        "node_count": 140,
+        "nodes_missing_resolution_states": 0,
+        "nodes_missing_role_states": 0,
+        "resolution_state_node_counts": {
+          "RESOLVED": 140
+        },
+        "role_counts": {
+          "PRECEDENT": 140
+        },
+        "role_state_node_counts": {
+          "PRECEDENT": 140
+        }
+      },
+      "relation": "P",
+      "repeated_occurrence_count": 4,
+      "scc_count": 140,
+      "sorted_in_degree": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "start_count": 140,
+      "terminal_component_counts_by_class": {
+        "OBSERVED_ROOT": 121
+      },
+      "terminal_reachability_count_distribution_by_class": {
+        "OBSERVED_ROOT": [
+          {
+            "reachable_from_start_count": 1,
+            "terminal_count": 113
+          },
+          {
+            "reachable_from_start_count": 2,
+            "terminal_count": 3
+          },
+          {
+            "reachable_from_start_count": 14,
+            "terminal_count": 3
+          },
+          {
+            "reachable_from_start_count": 15,
+            "terminal_count": 1
+          },
+          {
+            "reachable_from_start_count": 17,
+            "terminal_count": 1
+          }
+        ]
+      },
+      "top5_by_role": {
+        "PRECEDENT": {
+          "top5_in_degree_total": 13,
+          "top5_share_all_edges": 0.3939393939393939,
+          "top5_share_within_type": 0.3939393939393939,
+          "type_in_degree_total": 33
+        }
+      },
+      "unique_edge_count": 33
+    }
+  },
+  "schema": "lodestone-rests-on-public-h2/v1",
+  "unsupported_field_count": 31,
+  "unsupported_reference_count": 88
+}

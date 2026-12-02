@@ -1,0 +1,84 @@
+{
+  "schema": "lodestone-rests-on-public-coverage/v1",
+  "receipt_count": 140,
+  "formats": {
+    "markdown": {
+      "receipt_count": 88,
+      "selection_exclusions": {
+        "ELIGIBLE": 35,
+        "NO_LIST": 24,
+        "UNSUPPORTED_TEXT": 26,
+        "SINGLETON": 3
+      },
+      "chosen_fields": {
+        "files_read": 62,
+        "NONE": 24,
+        "observed_inputs": 2
+      },
+      "field_shapes": {
+        "files_read": {
+          "ORDERED": 38,
+          "ABSENT": 25,
+          "OPAQUE_TEXT": 25
+        },
+        "observed_inputs": {
+          "ORDERED": 57,
+          "ABSENT": 26,
+          "OPAQUE_TEXT": 5
+        },
+        "prior_receipts": {
+          "ABSENT": 88
+        },
+        "prior_receipt": {
+          "ABSENT": 88
+        },
+        "join_predecessors": {
+          "ABSENT": 88
+        },
+        "approval_reference": {
+          "ORDERED": 33,
+          "ABSENT": 24,
+          "OPAQUE_TEXT": 31
+        }
+      }
+    },
+    "json": {
+      "receipt_count": 52,
+      "selection_exclusions": {
+        "ELIGIBLE": 41,
+        "UNRESOLVED_SHAPE": 11
+      },
+      "chosen_fields": {
+        "files_read": 41,
+        "NONE": 11
+      },
+      "field_shapes": {
+        "files_read": {
+          "ORDERED": 41,
+          "UNORDERED": 9,
+          "ABSENT": 2
+        },
+        "observed_inputs": {
+          "UNRESOLVED_SHAPE": 52
+        },
+        "prior_receipts": {
+          "ABSENT": 38,
+          "ORDERED": 14
+        },
+        "prior_receipt": {
+          "ABSENT": 51,
+          "ORDERED": 1
+        },
+        "join_predecessors": {
+          "ABSENT": 45,
+          "ORDERED": 7
+        },
+        "approval_reference": {
+          "ORDERED": 52
+        }
+      }
+    }
+  },
+  "historical_root_alias_items_applied": 0,
+  "interpretation": "Extraction coverage only; absent/unsupported recorded fields do not prove absence of evidence or dependency."
+}
