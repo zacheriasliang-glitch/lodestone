@@ -1,0 +1,28 @@
+name: Receipt research synthetic checks
+
+on:
+  push:
+    paths:
+      - 'experiments/rests-on-20261129/**'
+      - '.github/workflows/rests-on-research.yml'
+  pull_request:
+    paths:
+      - 'experiments/rests-on-20261129/**'
+      - '.github/workflows/rests-on-research.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate generic code with synthetic receipts and repositories
+        working-directory: experiments/rests-on-20261129
+        run: python -B -m unittest discover -v -p 'test_*.py'
