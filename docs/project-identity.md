@@ -1,8 +1,8 @@
 # Lodestone Lab: project identity and evidence
 
-**Lodestone Lab is a local AI project notebook that keeps selected source records,
-outcomes and corrections, and lets you inspect recorded model requests and
-responses.**
+**Lodestone Lab is a local AI workbench. Run experiments on your computer,
+trace project decisions to their sources, and test whether corrections
+improve later answers.**
 
 **Lodestone Lab** is the public name of the open-source toolkit and desktop
 application maintained in

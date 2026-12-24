@@ -1,13 +1,19 @@
 # Lodestone Lab
 
-**Lodestone Lab is a local AI project notebook that keeps selected source records,
-outcomes and corrections, and lets you inspect recorded model requests and
-responses.**
+**Lodestone Lab is a local AI workbench. Run experiments on your computer,
+trace project decisions to their sources, and test whether corrections
+improve later answers.**
 
-**Official repository:** [zacheriasliang-glitch/lodestone](https://github.com/zacheriasliang-glitch/lodestone)
-· **[Official desktop downloads — v0.4.0](https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0)**
+[Official repository](https://github.com/zacheriasliang-glitch/lodestone)
+· **[Desktop downloads — v0.4.0](https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0)**
 · [Stable core v0.3.2](https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.3.2)
 · [Core quickstart](docs/quickstart.md) · [All tools](docs/toolkits.md)
+· [Uses and limits](docs/project-identity.md#who-it-is-useful-for-today)
+
+Suppose a model suggests moving your website to a new domain. You decide to
+keep the current one and save that correction in Unified Loom. When you ask for
+a launch plan again, inspect the recorded exchange. Did the request include
+the correction? Did the plan keep your domain?
 
 [Lodestone Lab Desktop v0.4.0](https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0)
 provides separate downloads for Intel macOS, Ubuntu 24.04 x86_64 and Windows
@@ -16,10 +22,6 @@ retained outcomes and corrections in a per-user installation. Read the
 [desktop installation guide](desktop/README.md), check the named release's
 availability and verification record, and use the ZIP matching your platform.
 The desktop distribution is unsigned. Its [platform/function matrix](desktop/README.md#current-platform-and-function-availability) lists the supported Windows toolkit subset and optional routes that remain unavailable. Decision quality and semantic learning are not established. The separately usable core below keeps its own release history.
-
-Use it to keep project decisions understandable across sessions or to inspect
-model encounters and the corrections selected for later requests. See
-[current uses and limits](docs/project-identity.md#who-it-is-useful-for-today).
 
 | Desktop download | Architecture |
 |---|---|

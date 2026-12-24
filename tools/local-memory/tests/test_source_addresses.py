@@ -80,7 +80,7 @@ class SourceAddressTests(unittest.TestCase):
         self.source("release/README.md", raw)
         identity = self.note("Project knowledge handoff", "Find the public toolkit's purpose.",
                              "repository://README.md")
-        url = "https://github.com/zacheriasliang-glitch/lodestone/blob/ec4f985a25edf2e5e3e5e49ad84975322d8dae51/README.md"
+        url = "https://github.com/zacheriasliang-glitch/lodestone/blob/main/README.md#L3-L5"
         memory_before = self.snapshot(self.root)
         sources_before = self.snapshot(self.scope)
         with patch("socket.create_connection", side_effect=AssertionError("No network for source addresses")):
@@ -88,9 +88,9 @@ class SourceAddressTests(unittest.TestCase):
                               capture="public-source-copy", attribution="Lodestone README authors",
                               source_url=url)
             report = self.resolve("project knowledge")
-        expected = ("**Lodestone Lab is a local AI project notebook that keeps selected source records,\n"
-                    "outcomes and corrections, and lets you inspect recorded model requests and\n"
-                    "responses.**\n")
+        expected = ("**Lodestone Lab is a local AI workbench. Run experiments on your computer,\n"
+                    "trace project decisions to their sources, and test whether corrections\n"
+                    "improve later answers.**\n")
         self.assertTrue(added["created"])
         self.assertEqual(added["text"], expected)
         self.assertEqual(report["schema"], "lodestone-source-addresses/v1")
