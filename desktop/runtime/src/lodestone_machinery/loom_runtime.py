@@ -33,12 +33,16 @@ _MAX_FILE = 2 * 1024 * 1024
 def _native_inspection_details(exc):
     """Retain bounded native sampling facts, never arbitrary exception text."""
     api = getattr(exc, "native_api", None)
-    if api not in ("GetProcessMemoryInfo", "QueryFullProcessImageNameW"):
+    if type(api) is not str or api not in ("OpenProcess", "GetProcessMemoryInfo", "QueryFullProcessImageNameW"):
         return None
     details = {"api": api, "pid": getattr(exc, "native_pid", None),
-               "errno": getattr(exc, "errno", None), "winerror": getattr(exc, "winerror", None),
-               "wait_result": getattr(exc, "native_wait_result", None)}
+               "errno": getattr(exc, "errno", None), "winerror": getattr(exc, "winerror", None)}
+    # A denied open can fail verification before there is a handle to wait on.
+    if api != "OpenProcess" or hasattr(exc, "native_wait_result"):
+        details["wait_result"] = getattr(exc, "native_wait_result", None)
     if hasattr(exc, "native_wait_winerror"):
+        if details.get("wait_result") != 0xffffffff:
+            return None
         details["wait_winerror"] = exc.native_wait_winerror
     if any(type(value) is not int or not 0 <= value <= 0xffffffff
            for key, value in details.items() if key != "api"):

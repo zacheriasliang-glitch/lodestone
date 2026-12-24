@@ -1709,7 +1709,7 @@
     "runtime/src/lodestone_machinery/loom_runtime.py": {
       "origin": "unified-runtime",
       "path": "src/lodestone_machinery/loom_runtime.py",
-      "sha256": "9899a542a4d09253555db4d8799c5aa3d4dda54cab15d9293327bd088f797b74",
+      "sha256": "39b231c531b38ca002defab0be7cd74e9d4374cf26ca0cf90779264c2b5904d2",
       "source_sha256": "972a6b017b94315a3af64bb097b1ee1fe513ec76497c01c22ead45bd490cf878"
     },
     "runtime/src/lodestone_machinery/loom_runtime_worker.py": {
@@ -1889,7 +1889,7 @@
     "runtime/src/lodestone_machinery/portable_process.py": {
       "origin": "lodestone-public",
       "path": "desktop/runtime/src/lodestone_machinery/portable_process.py",
-      "sha256": "b54e0e97b909cba0d870c98b0224c5d8597fe072e541de2fde7000e26bf4c8c5",
+      "sha256": "2a6a6806ffe329221bee5be1f19792670805db4c55cd44a209356987b2711bec",
       "source_sha256": "418db93c9738c2aa12269604b1d3aa302accf52bc0af7c4c459f130cacb277c7"
     },
     "runtime/src/lodestone_machinery/pressure_pair.py": {
@@ -2798,8 +2798,8 @@
     {
       "implementation_commit": "40e6672dd3403bae357345d7eb3016dd075e660d",
       "path": "runtime/src/lodestone_machinery/loom_runtime.py",
-      "reason": "Expose explicit per-encounter retained lessons and evidence-first decisions; preserve ordinary defaults, raw responses, and exact historical learning bindings. Add opt-in native reference-history inventories and validated explicit windows of 1\u201332 recent runs; preserve ordinary v1 defaults, exact retained records and existing reader decisions. Carry explicit per-encounter voxel teaching through retained adapter practice, Conscience validation and execution identity while preserving existing history selection and no-voxel prompt bytes. Add native Windows and Linux process supervision, file custody and durable retained-learning publication; retain original macOS behavior and explicit unsupported execution routes. Preserve allowlisted native inspection API/PID/error/wait facts in failed supervisor receipts without arbitrary exception text.",
-      "sha256": "9899a542a4d09253555db4d8799c5aa3d4dda54cab15d9293327bd088f797b74",
+      "reason": "Expose explicit per-encounter retained lessons and evidence-first decisions; preserve ordinary defaults, raw responses, and exact historical learning bindings. Add opt-in native reference-history inventories and validated explicit windows of 1\u201332 recent runs; preserve ordinary v1 defaults, exact retained records and existing reader decisions. Carry explicit per-encounter voxel teaching through retained adapter practice, Conscience validation and execution identity while preserving existing history selection and no-voxel prompt bytes. Add native Windows and Linux process supervision, file custody and durable retained-learning publication; retain original macOS behavior and explicit unsupported execution routes. Preserve allowlisted native inspection API/PID/error/wait facts in failed supervisor receipts without arbitrary exception text. Include bounded OpenProcess failures even when verification prevents a wait.",
+      "sha256": "39b231c531b38ca002defab0be7cd74e9d4374cf26ca0cf90779264c2b5904d2",
       "source_sha256": "972a6b017b94315a3af64bb097b1ee1fe513ec76497c01c22ead45bd490cf878"
     },
     {
@@ -2852,8 +2852,8 @@
     },
     {
       "path": "runtime/src/lodestone_machinery/portable_process.py",
-      "reason": "Add native Windows and Linux process supervision, file custody and durable retained-learning publication; retain original macOS behavior and explicit unsupported execution routes. Retain identity-bound Windows descendant handles and confirm their signaled completion before stop success; permit a shared bounded completion grace after inspection fails only on the same verified handle. Share explicit borrowed-handle completion ownership with the AppContainer launcher, whose cleanup additionally requires complete bounded lifetime identity coverage. Clarify that reader stop covers observed identities and strict permission cleanup requires lifetime history.",
-      "sha256": "b54e0e97b909cba0d870c98b0224c5d8597fe072e541de2fde7000e26bf4c8c5",
+      "reason": "Add native Windows and Linux process supervision, file custody and durable retained-learning publication; retain original macOS behavior and explicit unsupported execution routes. Retain identity-bound Windows descendant handles and confirm their signaled completion before stop success; permit a shared bounded completion grace after inspection fails only on the same verified handle. Share explicit borrowed-handle completion ownership with the AppContainer launcher, whose cleanup additionally requires complete bounded lifetime identity coverage. Clarify that reader stop covers observed identities and strict permission cleanup requires lifetime history. Recheck an access-denied reader open using a limited handle only to confirm a known member has exited.",
+      "sha256": "2a6a6806ffe329221bee5be1f19792670805db4c55cd44a209356987b2711bec",
       "source_sha256": "418db93c9738c2aa12269604b1d3aa302accf52bc0af7c4c459f130cacb277c7"
     },
     {

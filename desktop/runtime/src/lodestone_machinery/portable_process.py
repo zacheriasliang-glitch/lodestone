@@ -506,6 +506,40 @@ class WindowsJobProcess(WindowsJobCompletion):
         failure.add_note(f"{api} failed for owned PID {pid}; completion wait returned {state}")
         raise failure
 
+    def _require_denied_open_exit(self, pid, deadline):
+        # A failed open gave us no handle. Tie the new one to an identity
+        # we already hold, so PID reuse cannot excuse a missing RSS sample.
+        failure = ctypes.WinError(5)  # original ERROR_ACCESS_DENIED
+        failure.native_api, failure.native_pid = "OpenProcess", pid
+        if time.monotonic() >= deadline:
+            raise failure
+        kernel = self.api.kernel
+        # SYNCHRONIZE | PROCESS_QUERY_LIMITED_INFORMATION. Never sample
+        # memory with this handle or use a different handle for the wait.
+        process = kernel.OpenProcess(0x100000 | 0x1000, False, pid)
+        if not process:
+            raise failure
+        try:
+            belongs = self.api.w.BOOL()
+            if not kernel.IsProcessInJob(process, self._job, ctypes.byref(belongs)) or not belongs.value:
+                raise failure
+            try:
+                identity = self._member_identity(process, pid)
+                if pid == self.pid:
+                    known = identity == self._member_identity(self._process, pid)
+                else:
+                    known = identity in self._member_handles
+            except OSError:
+                raise failure from None
+            if not known or not identity[1] or time.monotonic() >= deadline:
+                raise failure
+            self._require_sampled_exit(process, pid, "OpenProcess", 5, deadline)
+            if time.monotonic() > deadline:
+                raise failure
+        finally:
+            # The launch handle or retained sample still owns stop evidence.
+            kernel.CloseHandle(process)
+
     def snapshot(self):
         # One short completion grace for the whole sample, not per member.
         exit_deadline = time.monotonic() + .1
@@ -516,6 +550,9 @@ class WindowsJobProcess(WindowsJobCompletion):
             process = self.api.kernel.OpenProcess(0x100000 | 0x400 | 0x10, False, pid)
             if not process:
                 error = ctypes.get_last_error()
+                if error == 5:
+                    self._require_denied_open_exit(pid, exit_deadline)
+                    continue
                 if error == 87 and pid not in self.pids():
                     continue
                 raise ctypes.WinError(error)
