@@ -1,8 +1,8 @@
 # Lodestone Lab
 
-**Lodestone Lab is a local AI workbench. Run experiments on your computer,
-trace project decisions to their sources, and test whether corrections
-improve later answers.**
+**Lodestone Lab explores how a distributed learning system can work on
+one computer. Run local AI experiments, trace decisions to their sources,
+and test whether corrections improve later answers.**
 
 [Official repository](https://github.com/zacheriasliang-glitch/lodestone)
 · **[Desktop downloads — v0.4.0](https://github.com/zacheriasliang-glitch/lodestone/releases/tag/v0.4.0)**

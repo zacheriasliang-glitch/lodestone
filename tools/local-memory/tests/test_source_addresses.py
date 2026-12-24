@@ -88,9 +88,9 @@ class SourceAddressTests(unittest.TestCase):
                               capture="public-source-copy", attribution="Lodestone README authors",
                               source_url=url)
             report = self.resolve("project knowledge")
-        expected = ("**Lodestone Lab is a local AI workbench. Run experiments on your computer,\n"
-                    "trace project decisions to their sources, and test whether corrections\n"
-                    "improve later answers.**\n")
+        expected = ("**Lodestone Lab explores how a distributed learning system can work on\n"
+                    "one computer. Run local AI experiments, trace decisions to their sources,\n"
+                    "and test whether corrections improve later answers.**\n")
         self.assertTrue(added["created"])
         self.assertEqual(added["text"], expected)
         self.assertEqual(report["schema"], "lodestone-source-addresses/v1")

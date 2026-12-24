@@ -1,8 +1,8 @@
 # Lodestone Lab: project identity and evidence
 
-**Lodestone Lab is a local AI workbench. Run experiments on your computer,
-trace project decisions to their sources, and test whether corrections
-improve later answers.**
+**Lodestone Lab explores how a distributed learning system can work on
+one computer. Run local AI experiments, trace decisions to their sources,
+and test whether corrections improve later answers.**
 
 **Lodestone Lab** is the public name of the open-source toolkit and desktop
 application maintained in
@@ -45,6 +45,15 @@ Inspect the actual outcome status before treating a request as a completed model
 encounter.
 
 ## What the software does
+
+In Lodestone, people and software divide the work. For example, you approve
+a task, a [Nurarihyon](nurarihyon.md) worker prepares a change, and a
+separate controller checks it against the source before publishing it to
+[Pando](pando.md), the local board. You can inspect the record at each step.
+
+The research question is whether a lesson learned in one place can help
+with a later decision elsewhere. You can investigate that question without
+training a model across multiple computers.
 
 - Unified Loom assembles model requests, runs the local reader and retains
   encounters, outcomes and corrections.
