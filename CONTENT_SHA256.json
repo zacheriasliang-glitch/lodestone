@@ -427,7 +427,7 @@
   "tests/desktop/test_windows_policy_check.py": "bd7bf4b28f9889e300774e9bdebd22342215cd6c03c1945dc54a543b2b285d6d",
   "tests/desktop/test_windows_preflight.py": "b590ebbcfe77d1acd8ce7f7f1e8288981ea266e7905342aa82e63598c226fac8",
   "tests/desktop/test_windows_review_custody.py": "a3cc339083041fac853f3cc4dfc4819fe44bbbf84e7a593a51da62427e558ea5",
-  "tests/desktop/test_windows_snapshot_exit.py": "880dcb3539d2e7d520542b2ef0d1544f158b2ad3adce16fc36e4ef074b229fc5",
+  "tests/desktop/test_windows_snapshot_exit.py": "5b65a96dd65d35f29880cdfca498246fa6712c3746bc39386f30e67677b99e1b",
   "tests/desktop/test_windows_stop_completion.py": "b00089713e7f016f31811dbf0c0cdf3432bab91654d2b44f9bc0d572e435d977",
   "tests/desktop_gui/test_about_version.py": "3f4532c1741d802714b643172fbd64fd669596f32b90777ca0efc62ce894fda4",
   "tests/desktop_gui/test_conversation_persistence.py": "725f934a5cf5b8f5c87b1bcb2b381a2b531b62b92597edbfa0db20db4dca7207",

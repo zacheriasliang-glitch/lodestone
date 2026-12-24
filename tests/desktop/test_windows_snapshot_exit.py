@@ -419,7 +419,7 @@ class NativeSnapshotExitTests(unittest.TestCase):
 
 @unittest.skipUnless(sys.platform == "win32", "Native Windows limited-rights exit probe")
 class NativeOpenExitTests(unittest.TestCase):
-    def probe(self, child, pid, *, exiting=False):
+    def probe(self, child, pid, *, owned=True, exiting=False):
         # Inject one denial. The limited open, Job check, identity, waits and
         # closes all use real process handles. This does not assume the OS
         # will spontaneously return ERROR_ACCESS_DENIED on a particular run.
@@ -427,6 +427,7 @@ class NativeOpenExitTests(unittest.TestCase):
         full, limited = 0x100000 | 0x400 | 0x10, 0x100000 | 0x1000
         real_open, real_wait = kernel.OpenProcess, kernel.WaitForSingleObject
         real_close = kernel.CloseHandle
+        real_check = child._require_denied_open_exit
         attempts, handles, waits, closed = [], [], [], []
 
         def denied_open(access, inherit, candidate):
@@ -443,14 +444,16 @@ class NativeOpenExitTests(unittest.TestCase):
             return handle
 
         def wait(handle, milliseconds):
-            if closed or handle not in handles:
+            if handle not in handles:
                 return real_wait(handle, milliseconds)
+            self.assertFalse(closed)
             self.assertTrue(0 <= milliseconds <= 100)
-            self.assertEqual(pid, child.pid)
+            self.assertTrue(owned)
             identity.assert_any_call(handle, pid)
             if exiting:
                 # Start teardown only after the limited handle is bound.
                 # Use the fixture's original launch handle for termination.
+                self.assertEqual(pid, child.pid)
                 child.api.check(kernel.TerminateProcess(child._process, 23))
             state = real_wait(handle, milliseconds)
             waits.append(state)
@@ -462,9 +465,16 @@ class NativeOpenExitTests(unittest.TestCase):
                 closed.append((handle, bool(result)))
             return result
 
+        def observe_check(candidate, deadline):
+            # A later Job member can reuse the same handle number. Observe
+            # only this reopen, including its finally on a refused sample.
+            self.assertEqual(candidate, pid)
+            with patch.object(kernel, "WaitForSingleObject", wait), \
+                    patch.object(kernel, "CloseHandle", close):
+                return real_check(candidate, deadline)
+
         with patch.object(kernel, "OpenProcess", denied_open), \
-                patch.object(kernel, "WaitForSingleObject", wait), \
-                patch.object(kernel, "CloseHandle", close), \
+                patch.object(child, "_require_denied_open_exit", observe_check), \
                 patch.object(kernel, "IsProcessInJob", wraps=kernel.IsProcessInJob) as membership, \
                 patch.object(child, "_member_identity", wraps=child._member_identity) as identity:
             if exiting:
@@ -473,7 +483,7 @@ class NativeOpenExitTests(unittest.TestCase):
                 with self.assertRaises(PermissionError) as caught:
                     child.snapshot()
                 self.assertEqual(caught.exception.winerror, 5)
-                if pid == child.pid:
+                if owned:
                     details = runtime._native_inspection_details(caught.exception)
                     self.assertEqual((details["api"], details["pid"], details["wait_result"]),
                                      ("OpenProcess", pid, 258))
@@ -481,7 +491,7 @@ class NativeOpenExitTests(unittest.TestCase):
         self.assertTrue(handles[0])
         self.assertEqual(closed, [(handles[0], True)])
         self.assertIn((handles[0], child._job), [c.args[:2] for c in membership.call_args_list])
-        if pid == child.pid:
+        if owned:
             self.assertEqual(waits, [0 if exiting else 258])
         else:
             self.assertEqual(waits, [])
@@ -489,7 +499,16 @@ class NativeOpenExitTests(unittest.TestCase):
     def test_minimal_reopen_foreign_live_and_exiting(self):
         with tempfile.TemporaryDirectory(prefix="Loom open ") as temporary:
             root = Path(temporary)
-            script = "import time\nopen('ready', 'wb').close()\ntime.sleep(30)"
+            script = """
+import subprocess, sys
+subprocess.run([sys.executable, '-I', '-B', '-S', '-c', '''
+import os, time
+from pathlib import Path
+Path('pid').write_text(str(os.getpid()), encoding='ascii')
+Path('pid').rename('ready')
+time.sleep(30)
+'''], check=True)
+"""
             limit = 256 * 1024 * 1024
             with (root / "out").open("wb") as out, (root / "err").open("wb") as err:
                 child = native.WindowsJobProcess([sys.executable, "-I", "-B", "-S", "-c", script],
@@ -501,12 +520,21 @@ class NativeOpenExitTests(unittest.TestCase):
                     self.assertIsNone(child.poll())
                     self.assertLess(time.monotonic(), deadline, "Fixture failed to start")
                     time.sleep(.01)
-                self.assertTrue(any(r["pid"] == child.pid and r["rss_bytes"] > 0 for r in child.snapshot()))
+                descendant = int((root / "ready").read_text(encoding="ascii"))
+                sampled = {r["pid"] for r in child.snapshot() if r["rss_bytes"] > 0}
+                self.assertNotEqual(child.pid, descendant)
+                self.assertTrue({child.pid, descendant} <= sampled)
                 kernel = child.api.kernel
                 foreign = child.api.check(kernel.GetProcessId(kernel.GetCurrentProcess()))
                 # Simulate a stale PID list pointing at our supervisor, outside the child Job.
                 with patch.object(child, "pids", return_value=[foreign]):
-                    self.probe(child, foreign)
+                    self.probe(child, foreign, owned=False)
+                # Refusing a live descendant must leave its stop handle intact.
+                (binding,) = [key for key in child._member_handles if key[0] == descendant]
+                held = child._member_handles[binding]
+                self.probe(child, descendant)
+                self.assertEqual(child._member_handles[binding], held)
+                self.assertEqual(kernel.WaitForSingleObject(held, 0), 258)
                 self.probe(child, child.pid)
                 self.assertIsNone(child.poll())
                 self.assertTrue(any(r["pid"] == child.pid and r["rss_bytes"] > 0 for r in child.snapshot()))
