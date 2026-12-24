@@ -381,6 +381,12 @@ class WindowsJobProcess(WindowsJobCompletion):
     Job handle also kills every member, including if this supervisor crashes.
     No process is resumed after failed assignment; parent/nested Job restrictions
     therefore cause explicit refusal rather than an unowned worker.
+
+    Reader stop confirms completion for the parent and the identities
+    observed during sampling and stop capture. A descendant can join and
+    leave the Job between observations. For AppContainer permission and
+    profile cleanup, use strict WindowsJobCompletion, which also requires
+    the verified identities to cover the Job's entire lifetime.
     """
     def __init__(self, command, *, cwd, env, stdout, stderr, max_memory_bytes):
         if (type(max_memory_bytes) is not int or not 1 <= max_memory_bytes <= 4294967296
